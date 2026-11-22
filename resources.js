@@ -155,12 +155,12 @@ window.RESOURCE_ITEMS = [
     isAffiliate:true, published:true, resourceUrl:"https://calmtocreate.com/shop/2a09ee26-1d33-49f8-856a-707befb53d5b?t=1792811605381", videoUrl:""
   },
   {
-    id:"facebook-ecosystem",
+    id:"silent-ecosystem",
     category:"systems",
-    title:"Facebook Ecosystem Strategy",
+    title:"Silent Ecosystem Strategy",
     type:"Affiliate resource",
-    description:"Explore a systems-oriented approach to connecting Facebook content and business goals.",
+    description:"Explore a front-end and back-end system that connects your content and conversations with funnels, emails, and automations.",
     why:"An affiliate resource for someone who wants a plan rather than simply posting more.",
-    isAffiliate:true, published:true, resourceUrl:"https://calmtocreate.com/shop/32e0c879-a691-4379-b47e-b284679121e9?t=1792811651235", videoUrl:""
+    isAffiliate:true, published:true, resourceUrl:"https://calmtocreate.com/shop/3b1b6770-56ba-47d8-8ddd-e11b7a71b839", videoUrl:""
   }
 ];
